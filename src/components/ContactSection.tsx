@@ -8,9 +8,9 @@ import { useToast } from "@/hooks/use-toast";
 import AnimatedSection from "./AnimatedSection";
 
 const contactInfo = [
-  { icon: Mail, label: "sureshsuwal111@gmail.com", href: "mailto:sureshsuwal111@gmail.com" },
-  { icon: Phone, label: "+977-9808225590", href: "tel:+9779808225590" },
-  { icon: MapPin, label: "Byasi, Bhaktapur, Nepal", href: "#" },
+  { icon: Mail, label: "srshsuwal@gmail.com", href: "mailto:srshsuwal@gmail.com" },
+  { icon: Phone, label: "+977-9849179133", href: "tel:+9779849179133" },
+  { icon: MapPin, label: "Byasi, Bhaktapur, Nepal", href: "https://maps.app.goo.gl/q7fgUC11tGWCwDg47" },
 ];
 
 const ContactSection = () => {
